@@ -25,7 +25,7 @@ Frontend Developer focused on UI/UX, product thinking, and responsive web applic
 ---
 
 ## 📌 Featured Projects
-- Garage Management System
+- Skincare Appointment Booking system
 - Transport Operations Management System
 - Retail & Inventory Management System
 - Fresh Food Supply Chain System
